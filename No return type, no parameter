@@ -1,0 +1,14 @@
+#include <stdio.h>
+#include <conio.h>
+int main()
+{
+    add();
+}
+add()
+{
+    int a, b;
+    printf("enter a and b values");
+    scanf("%d%d", &a, &b);
+    printf("addition of %d and %d is: %d", a, b, a+b);
+    getch();
+}
