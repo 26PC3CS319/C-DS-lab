@@ -1,0 +1,46 @@
+#include <stdio.h>
+#include <conio.h>
+
+int main()
+{
+    int add, sub, mul, div, mod, a, b, choice;
+
+    printf("Enter a and b values: ");
+    scanf("%d%d", &a, &b);
+
+    printf("Enter your choice\n1: add\n2: sub\n3: mul\n4: div\n5: mod");
+    scanf("%d", &choice);
+
+    switch(choice)
+    {
+        case 1:
+            add = a + b;
+            printf("add value is : %d", add);
+            break;
+
+        case 2:
+            sub = a - b;
+            printf("sub value is : %d", sub);
+            break;
+
+        case 3:
+            mul = a * b;
+            printf("mul val is : %d", mul);
+            break;
+
+        case 4:
+            div = a / b;
+            printf("div val is : %d", div);
+            break;
+
+        case 5:
+            mod = a % b;
+            printf("mod val is : %d", mod);
+            break;
+
+        default:
+            printf("Invalid choice");
+    }
+
+    return 0;
+}
