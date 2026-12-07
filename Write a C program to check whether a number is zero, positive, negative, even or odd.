@@ -1,0 +1,19 @@
+#include <stdio.h>
+main()
+{
+    int number;
+    printf("enter any number: ");
+    scanf("%d", &number);
+    if (number == 0)
+        printf("number is zero");
+    else if ((number < 0) && (number % 2 == 1))
+        printf("number is neg and odd");
+    else if ((number < 0) && (number % 2 == 0))
+        printf("number is neg and even");
+    else if ((number > 0) && (number % 2 == 1))
+        printf("number is pos and odd");
+    else if ((number > 0) && (number % 2 == 0))
+        printf("number is pos and even");
+    else
+        printf("Invalid input");
+}
