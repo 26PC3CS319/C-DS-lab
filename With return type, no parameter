@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include <conio.h>
+void main()
+{
+    int result;
+    clrscr();
+    result = add();
+    printf("result is %d", result);
+    getch();
+}
+add()
+{
+    int a, b;
+    printf("enter a and b values");
+    scanf("%d%d", &a, &b);
+    return a+b;
+}
