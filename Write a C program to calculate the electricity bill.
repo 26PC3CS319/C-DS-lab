@@ -1,0 +1,21 @@
+#include <stdio.h>
+main()
+{
+    int units;
+    printf("enter number of units : ");
+    scanf("%d", &units);
+    if (units >= 0 && units <= 30)
+        printf("elec bill amt is : %f", units * 1.90);
+    else if (units >= 31 && units <= 75)
+        printf("ele bill amt is : %f", units * 3.0);
+    else if (units >= 76 && units <= 125)
+        printf("ele bill amt is : %f", units * 4.50);
+    else if (units >= 126 && units <= 225)
+        printf("ele bill amt is : %f", units * 6.0);
+    else if (units >= 225 && units <= 400)
+        printf("ele bill amt is : %f", units * 8.75);
+    else if (units >= 401)
+        printf("ele bill amt is %d", units * 9.75);
+    else
+        printf("Invalid input");
+}
